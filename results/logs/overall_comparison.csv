@@ -1,0 +1,2 @@
+prompt_type,mean_box_iou,mean_mask_iou,precision,recall,f1_score,coco_bbox_ap,coco_bbox_ap50,coco_mask_ap,coco_mask_ap50,semantic_miss,semantic_extra,localization_error,segmentation_error,success_count
+predictions_simple,0.8700,0.9076,0.9512,0.9512,0.9512,0.7764,0.9006,0.8504,1.0000,1,1,7,0,156

@@ -1,0 +1,142 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "width": 640,
+      "height": 480,
+      "file_name": "mock_dog_cat.jpg"
+    },
+    {
+      "id": 2,
+      "width": 640,
+      "height": 480,
+      "file_name": "mock_car.jpg"
+    },
+    {
+      "id": 3,
+      "width": 640,
+      "height": 480,
+      "file_name": "mock_person.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "dog"
+    },
+    {
+      "id": 2,
+      "name": "cat"
+    },
+    {
+      "id": 3,
+      "name": "car"
+    },
+    {
+      "id": 4,
+      "name": "person"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 101,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        100,
+        150,
+        200,
+        250
+      ],
+      "area": 50000.0,
+      "iscrowd": 0,
+      "segmentation": [
+        [
+          100,
+          150,
+          300,
+          150,
+          300,
+          400,
+          100,
+          400
+        ]
+      ]
+    },
+    {
+      "id": 102,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        350,
+        200,
+        150,
+        150
+      ],
+      "area": 22500.0,
+      "iscrowd": 0,
+      "segmentation": [
+        [
+          350,
+          200,
+          500,
+          200,
+          500,
+          350,
+          350,
+          350
+        ]
+      ]
+    },
+    {
+      "id": 103,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        50,
+        100,
+        500,
+        300
+      ],
+      "area": 150000.0,
+      "iscrowd": 0,
+      "segmentation": [
+        [
+          50,
+          100,
+          550,
+          100,
+          550,
+          400,
+          50,
+          400
+        ]
+      ]
+    },
+    {
+      "id": 104,
+      "image_id": 3,
+      "category_id": 4,
+      "bbox": [
+        200,
+        50,
+        200,
+        380
+      ],
+      "area": 76000.0,
+      "iscrowd": 0,
+      "segmentation": [
+        [
+          200,
+          50,
+          400,
+          50,
+          400,
+          430,
+          200,
+          430
+        ]
+      ]
+    }
+  ]
+}
